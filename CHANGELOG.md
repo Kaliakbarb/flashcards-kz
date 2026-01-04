@@ -1,0 +1,3 @@
+# Changelog
+
+- adjust config handling
