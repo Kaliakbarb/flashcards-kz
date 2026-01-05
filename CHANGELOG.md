@@ -3,3 +3,4 @@
 - adjust config handling
 - tweak state handling
 - polish state handling
+- adjust docs wording
