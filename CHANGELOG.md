@@ -5,3 +5,4 @@
 - polish state handling
 - adjust docs wording
 - fix error handling
+- clean up docs wording
