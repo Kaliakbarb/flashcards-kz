@@ -4,3 +4,4 @@
 - tweak state handling
 - polish state handling
 - adjust docs wording
+- fix error handling
