@@ -4,3 +4,4 @@
 - [ ] dark mode
 - [ ] publish a small demo
 - [ ] add a CI workflow
+- [ ] add tests
