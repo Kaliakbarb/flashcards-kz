@@ -5,3 +5,4 @@
 - [ ] publish a small demo
 - [ ] add a CI workflow
 - [ ] add tests
+- [ ] performance pass
