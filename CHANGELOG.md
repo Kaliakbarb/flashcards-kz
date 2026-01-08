@@ -8,3 +8,4 @@
 - clean up docs wording
 - improve output formatting
 - tighten input parsing
+- tweak validation
