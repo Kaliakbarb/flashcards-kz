@@ -9,3 +9,4 @@
 - improve output formatting
 - tighten input parsing
 - tweak validation
+- clean up validation
