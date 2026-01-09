@@ -7,3 +7,4 @@
 - [ ] add tests
 - [ ] performance pass
 - [ ] better error messages
+- [ ] package it properly
