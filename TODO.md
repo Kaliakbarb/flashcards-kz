@@ -8,3 +8,4 @@
 - [ ] performance pass
 - [ ] better error messages
 - [ ] package it properly
+- [ ] add colors to output
