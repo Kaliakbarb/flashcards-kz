@@ -13,3 +13,4 @@
 - tweak output formatting
 - rework error handling
 - simplify validation
+- fix state handling
