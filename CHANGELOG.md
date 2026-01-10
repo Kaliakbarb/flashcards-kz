@@ -12,3 +12,4 @@
 - clean up validation
 - tweak output formatting
 - rework error handling
+- simplify validation
