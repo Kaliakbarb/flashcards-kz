@@ -14,3 +14,4 @@
 - rework error handling
 - simplify validation
 - fix state handling
+- refine naming
