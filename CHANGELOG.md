@@ -15,3 +15,4 @@
 - simplify validation
 - fix state handling
 - refine naming
+- adjust naming
