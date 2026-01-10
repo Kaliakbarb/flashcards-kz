@@ -10,3 +10,4 @@
 - [ ] package it properly
 - [ ] add colors to output
 - [ ] add screenshots to the readme
+- [ ] refactor into modules
