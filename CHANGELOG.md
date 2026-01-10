@@ -11,3 +11,4 @@
 - tweak validation
 - clean up validation
 - tweak output formatting
+- rework error handling
