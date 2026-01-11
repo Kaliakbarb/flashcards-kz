@@ -13,3 +13,4 @@
 - [ ] refactor into modules
 - [ ] add examples to the readme
 - [ ] handle unicode input
+- [ ] keyboard shortcuts
