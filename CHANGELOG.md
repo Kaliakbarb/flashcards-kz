@@ -17,3 +17,4 @@
 - refine naming
 - adjust naming
 - refine input parsing
+- fix validation
