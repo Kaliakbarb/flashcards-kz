@@ -18,3 +18,4 @@
 - adjust naming
 - refine input parsing
 - fix validation
+- fix main loop
