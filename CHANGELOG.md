@@ -20,3 +20,4 @@
 - fix validation
 - fix main loop
 - refine startup flow
+- clean up output formatting
