@@ -21,3 +21,4 @@
 - fix main loop
 - refine startup flow
 - clean up output formatting
+- improve startup flow
