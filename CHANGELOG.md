@@ -19,3 +19,4 @@
 - refine input parsing
 - fix validation
 - fix main loop
+- refine startup flow
