@@ -20,3 +20,4 @@
 - [ ] add a CI workflow
 - [ ] add tests
 - [ ] performance pass
+- [ ] better error messages
