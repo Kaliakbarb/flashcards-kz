@@ -23,3 +23,4 @@
 - clean up output formatting
 - improve startup flow
 - clean up input parsing
+- tweak input parsing
