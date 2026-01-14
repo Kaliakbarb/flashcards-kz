@@ -24,3 +24,4 @@
 - improve startup flow
 - clean up input parsing
 - tweak input parsing
+- tighten error handling
