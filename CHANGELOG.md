@@ -27,3 +27,4 @@
 - tighten error handling
 - rework main loop
 - improve docs wording
+- polish main loop
