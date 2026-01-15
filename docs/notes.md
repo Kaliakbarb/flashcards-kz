@@ -12,3 +12,4 @@
 - edge case: empty input used to crash, fixed
 - wrote down ideas from a blog post I read today
 - tried an alternative layout, kept the simple one
+- found a nicer color palette, may switch later
