@@ -30,3 +30,4 @@
 - polish main loop
 - refine output formatting
 - improve edge case handling
+- adjust state handling
