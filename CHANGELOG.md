@@ -25,3 +25,4 @@
 - clean up input parsing
 - tweak input parsing
 - tighten error handling
+- rework main loop
