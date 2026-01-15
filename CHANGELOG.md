@@ -26,3 +26,4 @@
 - tweak input parsing
 - tighten error handling
 - rework main loop
+- improve docs wording
