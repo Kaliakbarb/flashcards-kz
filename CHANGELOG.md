@@ -29,3 +29,4 @@
 - improve docs wording
 - polish main loop
 - refine output formatting
+- improve edge case handling
