@@ -31,3 +31,4 @@
 - refine output formatting
 - improve edge case handling
 - adjust state handling
+- improve input parsing
