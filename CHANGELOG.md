@@ -32,3 +32,4 @@
 - improve edge case handling
 - adjust state handling
 - improve input parsing
+- refine main loop
