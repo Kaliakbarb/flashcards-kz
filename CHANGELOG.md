@@ -33,3 +33,4 @@
 - adjust state handling
 - improve input parsing
 - refine main loop
+- improve state handling
