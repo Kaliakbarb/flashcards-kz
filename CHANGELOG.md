@@ -34,3 +34,4 @@
 - improve input parsing
 - refine main loop
 - improve state handling
+- simplify error handling
