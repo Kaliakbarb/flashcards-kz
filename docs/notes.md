@@ -17,3 +17,4 @@
 - sketched v2 of the interface on paper
 - should test this on windows at some point
 - profiled the slow path, most of the time is IO
+- thought about a plugin system - overkill for now
