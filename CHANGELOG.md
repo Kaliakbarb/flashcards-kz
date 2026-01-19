@@ -35,3 +35,4 @@
 - refine main loop
 - improve state handling
 - simplify error handling
+- rework startup flow
