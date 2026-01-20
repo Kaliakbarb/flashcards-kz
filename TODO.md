@@ -29,3 +29,4 @@
 - [ ] handle unicode input
 - [ ] keyboard shortcuts
 - [ ] support a config file
+- [ ] dark mode
