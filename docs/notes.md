@@ -20,3 +20,4 @@
 - thought about a plugin system - overkill for now
 - removed dead code left from the prototype
 - edge case: empty input used to crash, fixed
+- wrote down ideas from a blog post I read today
