@@ -38,3 +38,4 @@
 - rework startup flow
 - improve main loop
 - adjust main loop
+- polish startup flow
