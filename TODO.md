@@ -31,3 +31,4 @@
 - [ ] support a config file
 - [ ] dark mode
 - [ ] publish a small demo
+- [ ] add a CI workflow
