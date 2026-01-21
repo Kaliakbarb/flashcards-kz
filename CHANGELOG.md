@@ -37,3 +37,4 @@
 - simplify error handling
 - rework startup flow
 - improve main loop
+- adjust main loop
