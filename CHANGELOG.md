@@ -40,3 +40,4 @@
 - adjust main loop
 - polish startup flow
 - rework output formatting
+- tighten state handling
