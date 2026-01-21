@@ -41,3 +41,4 @@
 - polish startup flow
 - rework output formatting
 - tighten state handling
+- clean up startup flow
