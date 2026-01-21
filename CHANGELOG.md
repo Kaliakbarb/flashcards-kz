@@ -39,3 +39,4 @@
 - improve main loop
 - adjust main loop
 - polish startup flow
+- rework output formatting
