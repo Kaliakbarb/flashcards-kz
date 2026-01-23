@@ -45,3 +45,4 @@
 - improve help text
 - tweak startup flow
 - refine state handling
+- simplify edge case handling
