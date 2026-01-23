@@ -44,3 +44,4 @@
 - clean up startup flow
 - improve help text
 - tweak startup flow
+- refine state handling
