@@ -46,3 +46,4 @@
 - tweak startup flow
 - refine state handling
 - simplify edge case handling
+- tighten edge case handling
