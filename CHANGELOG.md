@@ -48,3 +48,4 @@
 - simplify edge case handling
 - tighten edge case handling
 - improve error handling
+- improve naming
