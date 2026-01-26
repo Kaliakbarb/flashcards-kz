@@ -49,3 +49,4 @@
 - tighten edge case handling
 - improve error handling
 - improve naming
+- polish validation
