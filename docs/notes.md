@@ -28,3 +28,4 @@
 - should test this on windows at some point
 - profiled the slow path, most of the time is IO
 - thought about a plugin system - overkill for now
+- removed dead code left from the prototype
