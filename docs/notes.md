@@ -26,3 +26,4 @@
 - renamed things until the code read like a sentence
 - sketched v2 of the interface on paper
 - should test this on windows at some point
+- profiled the slow path, most of the time is IO
