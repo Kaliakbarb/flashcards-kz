@@ -51,3 +51,4 @@
 - improve naming
 - polish validation
 - fix startup flow
+- clean up state handling
