@@ -42,3 +42,4 @@
 - [ ] add examples to the readme
 - [ ] handle unicode input
 - [ ] keyboard shortcuts
+- [ ] support a config file
