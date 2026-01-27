@@ -53,3 +53,4 @@
 - fix startup flow
 - clean up state handling
 - polish naming
+- refine error handling
