@@ -29,3 +29,4 @@
 - profiled the slow path, most of the time is IO
 - thought about a plugin system - overkill for now
 - removed dead code left from the prototype
+- edge case: empty input used to crash, fixed
