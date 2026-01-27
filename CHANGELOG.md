@@ -50,3 +50,4 @@
 - improve error handling
 - improve naming
 - polish validation
+- fix startup flow
