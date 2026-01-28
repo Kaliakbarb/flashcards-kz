@@ -54,3 +54,4 @@
 - clean up state handling
 - polish naming
 - refine error handling
+- adjust edge case handling
