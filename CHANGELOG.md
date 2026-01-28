@@ -55,3 +55,4 @@
 - polish naming
 - refine error handling
 - adjust edge case handling
+- fix help text
